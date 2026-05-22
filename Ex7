@@ -1,0 +1,13 @@
+salario = float(input("Digite o salário atual: R$ "))
+anos = int(input("Digite o tempo de empresa (em anos): "))
+
+if anos < 2:
+    percentual = 0.05
+elif 2 <= anos <= 5:
+    percentual = 0.10
+else:
+    percentual = 0.15
+
+novo_salario = salario * (1 + percentual)
+print(f"Percentual de aumento: {percentual * 100:.0f}%")
+print(f"Novo salário: R$ {novo_salario:.2f}")
